@@ -1,0 +1,9 @@
+Sorting algorithms
+==================
+
+Merge sort splits the array in half, sorts each half, and merges the two sorted
+halves. Its running time is n log n in every case, and it needs extra memory for
+the merge step. Quicksort partitions the array around a pivot and sorts the two
+partitions; it is fast in practice but degrades to quadratic time when the pivot
+choice is bad. Insertion sort is quadratic but beats both on very small arrays
+and on arrays that are already almost sorted.

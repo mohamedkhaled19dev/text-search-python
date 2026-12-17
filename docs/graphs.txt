@@ -1,0 +1,8 @@
+Graph traversal
+===============
+
+Breadth first search visits a graph level by level using a queue, and finds the
+shortest path in an unweighted graph. Depth first search follows one branch as
+far as possible using a stack or recursion, and is the basis for topological
+sorting and cycle detection. Dijkstra's algorithm extends breadth first search
+to weighted graphs with a priority queue.

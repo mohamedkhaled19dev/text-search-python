@@ -1,0 +1,9 @@
+Binary search trees
+===================
+
+A binary search tree stores keys so that every key in the left subtree is
+smaller than the node and every key in the right subtree is larger. Searching a
+binary search tree takes time proportional to the height of the tree, which is
+logarithmic when the tree stays balanced and linear in the worst case when it
+degenerates into a list. Balanced variants such as AVL trees and red-black trees
+keep the height logarithmic by rotating nodes after insertion and deletion.
